@@ -16,8 +16,8 @@ It doesn't account for loss events.
 
 ## Installation
 ### Requirements
-- Linux-based OS
-- conda 
+- Conda (Miniconda, Anaconda, or Mamba)
+- Linux or macOS
 
 ### Installation command
 
@@ -28,6 +28,10 @@ conda env create -f environment.yml
 conda activate EMERGENe
 bash install.sh
 ```
+
+The Conda environment installs the R packages available for your platform.
+`install.sh` installs any remaining required R packages from CRAN, including
+`TreeTools` on platforms where it is not available from Conda.
 ## Quick guide
 The standard inputs are a time scaled phylogenetic tree (Bacdating, BEAST...), and the output from AMRFinder
 
@@ -54,8 +58,9 @@ Increasing `nsim` can affect significantly the computational time when performin
 The tree labels need to match the strain names of AMRFinder output table!!!
 
 ### Test run
+Note that the test run reads a NEXUS tree and a custom CSV from test/, while EMERGENe reads a Newick tree and the actual AMRFinder TSV. 
 ```bash
-Rscript emergene_test_run.R -t test/phylo/tree.nex -amr test/metadata/amr.csv
+Rscript R/emergene_test_run.R -t test/phylo/tree.nex -amr test/metadata/amr.csv
 ```
 
 ## EMERGENe output summary
