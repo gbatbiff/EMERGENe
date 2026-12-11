@@ -22,7 +22,7 @@ It doesn't account for loss events.
 ### Installation command
 
 ```bash
-git clone https://github.com/gbatbiff/Emergene.git
+git clone https://github.com/gbatbiff/EMERGENe.git
 cd EMERGENe/
 conda env create -f environment.yml
 conda activate EMERGENe
